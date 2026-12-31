@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivpublic231296-create.github.io/sitemap.xml
